@@ -1,0 +1,21 @@
+{
+    "extends": "./tsconfig.json",
+    "compilerOptions": {
+        "module": "ESNext",
+        "moduleResolution": "Node",
+        "types": [
+            "mocha",
+            "chai",
+            "node"
+        ],
+        "esModuleInterop": true
+    },
+    "ts-node": {
+        "esm": true,
+        "experimentalSpecifierResolution": "node"
+    },
+    "include": [
+        "tests/**/*.ts",
+        "target/types/**/*.ts"
+    ]
+}

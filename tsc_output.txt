@@ -1,0 +1,9 @@
+tests/scalepass.ts(10,59): error TS2344: Type 'Scalepass' does not satisfy the constraint 'Idl'.
+  Type 'Scalepass' is missing the following properties from type 'Idl': address, metadata
+tests/scalepass.ts(35,47): error TS2339: Property 'userProfile' does not exist on type 'AccountNamespace<Scalepass>'.
+tests/scalepass.ts(55,47): error TS2339: Property 'userProfile' does not exist on type 'AccountNamespace<Scalepass>'.
+tests/security.ts(9,59): error TS2344: Type 'Scalepass' does not satisfy the constraint 'Idl'.
+  Type 'Scalepass' is missing the following properties from type 'Idl': address, metadata
+tests/security.ts(130,51): error TS2339: Property 'userProfile' does not exist on type 'AccountNamespace<Scalepass>'.
+tests/security.ts(238,51): error TS2339: Property 'userProfile' does not exist on type 'AccountNamespace<Scalepass>'.
+tests/security.ts(330,39): error TS2339: Property 'userProfile' does not exist on type 'AccountNamespace<Scalepass>'.
